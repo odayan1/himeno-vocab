@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>姫野くん専用 単語マスター｜準1級への道</title>
+<title>単語マスター｜準1級への道</title>
 <style>
 :root{--sky:#2fbdea;--green:#8dc63f;--yellow:#f7d000;--ink:#2b3a42;--bg:#f4fafd;--card:#fff;--ng:#e74c3c;--ok:#27ae60;--purple:#7d5fd3;}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
@@ -117,7 +117,7 @@ footer{text-align:center;font-size:11px;color:#a6bcc7;padding:18px 0 30px;}
 </head>
 <body>
 <header><div class="wrap">
-  <div class="t"><div class="brand">KATEKYO マンツーマン｜姫野くん専用</div><h1>単語マスター</h1><div class="sub">2級の取り違え直し → 準1級へ｜書けるまで覚える</div></div>
+  <div class="t"><div class="brand">KATEKYO マンツーマン</div><h1>単語マスター</h1><div class="sub">2級の取り違え直し → 準1級へ｜書けるまで覚える</div></div>
   <button class="homebtn" id="homeBtn">🏠 ホーム</button>
 </div></header>
 <div class="wrap" id="app"></div>
@@ -358,7 +358,7 @@ function result(){
   if(pass)confetti(gold);
   const words=SES.words,opt=SES.opt;
   const today=new Date().toLocaleDateString('ja-JP');
-  const summary=()=>`【単語マスター】姫野 ${today}\n${opt.title}：${pct}%\nまちがい：${wrong.map(o=>o.w.w).join(', ')||'なし'}`;
+  const summary=()=>`【単語マスター】${today}\n${opt.title}：${pct}%\nまちがい：${wrong.map(o=>o.w.w).join(', ')||'なし'}`;
   const copy=t=>{navigator.clipboard?navigator.clipboard.writeText(t).then(()=>alert('コピーしました！LINEなどに貼り付けて送ってね')):prompt('コピーしてね',t);};
   $('cp').onclick=()=>copy(summary());
   $('again').onclick=()=>startSession(words,opt);
